@@ -1,0 +1,46 @@
+Dataset: 
+
+Dataset name : Student Performance Prediction
+
+Dataset Link :https://www.kaggle.com/datasets/souradippal/student-performance-prediction
+
+
+
+
+before augmentation: 38000
+
+
+[0= Pass,  1=Fail]
+0=19011, 
+1=18989, 
+
+
+
+after augmentation: 114066
+
+0=57033, 
+1=57033, 
+
+---------------------------------
+
+Number of Data used : 114066
+
+Number of classes : 2
+
+
+Class Labels : [0 ,1] 
+
+
+Number of Data in each class label :
+[0=57033, 1=57033]
+
+================
+
+attribute: 
+Student ID	Study Hours per Week	Attendance Rate	Previous Grades	Participation in Extracurricular Activities	Parent Education Level	Passed
+
+
+Learning Rate : 0.001
+
+
+

@@ -1,0 +1,40 @@
+
+https://www.kaggle.com/datasets/souradippal/student-performance-prediction
+
+
+
+
+
+
+
+
+
+==============check========================
+https://www.kaggle.com/datasets/prajwalkanade/student-performance-prediction-dataset
+https://www.kaggle.com/datasets/rkiattisak/student-performance-in-mathematics
+https://www.kaggle.com/datasets/souradippal/student-performance-prediction
+https://www.kaggle.com/datasets/mrsimple07/student-exam-performance-prediction
+https://github.com/mohammedAljadd/students-performance-prediction/blob/main/student-data.csv 
+
+
+attribute: Student_ID	Student_Age	Sex	High_School_Type	Scholarship	Additional_Work	Sports_activity	Transportation	Weekly_Study_Hours	Attendance	Reading	Notes	Listening_in_Class	Project_work	Grade
+total records: 146
+
+attribute: gender	race/ethnicity	parental level of education	lunch	test preparation course	math score	reading score	writing score
+total records:1000
+
+
+attribute: Student ID	Study Hours per Week	Attendance Rate	Previous Grades	Participation in Extracurricular Activities	Parent Education Level	Passed
+total records:40000
+
+attribute: Study Hours	Previous Exam Score	Pass/Fail
+total records:500
+
+attribute: school	sex	age	address	famsize	Pstatus	Medu	Fedu	Mjob	Fjob	reason	guardian	traveltime	studytime	failures	schoolsup	famsup	paid	activities	nursery	higher	internet	romantic	famrel	freetime	goout	Dalc	Walc	health	absences	passed
+total records:396
+
+
+================ selvi akka told
+total records:40000
+ithu use panalama
+additional ah data augumentation panikonga
